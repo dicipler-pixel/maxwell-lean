@@ -117,6 +117,8 @@ Source links for the named declarations in the axiom audit. A declaration can be
 ## Maxwell/Treatise/CircuitFlux.lean
 
 - [`Maxwell.planeCoord_apply`](../../Maxwell/Treatise/CircuitFlux.lean#L77)
+- [`Maxwell.planeCoord_one_zero`](../../Maxwell/Treatise/CircuitFlux.lean#L80)
+- [`Maxwell.planeCoord_zero_one`](../../Maxwell/Treatise/CircuitFlux.lean#L83)
 - [`Maxwell.hasFDerivAt_pt0`](../../Maxwell/Treatise/CircuitFlux.lean#L95)
 - [`Maxwell.hasFDerivAt_pt1`](../../Maxwell/Treatise/CircuitFlux.lean#L101)
 - [`Maxwell.hasFDerivAt_pt2`](../../Maxwell/Treatise/CircuitFlux.lean#L107)

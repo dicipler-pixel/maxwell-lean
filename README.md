@@ -2,7 +2,7 @@
 
 # Maxwell's own electromagnetism, in Lean
 
-![Lean](https://img.shields.io/badge/Lean-v4.36.0--rc2-blue)
+![Lean](https://img.shields.io/badge/Lean-v4.36.0-blue)
 ![sorry](https://img.shields.io/badge/sorry-0-2EA043)
 ![Code: MIT](https://img.shields.io/badge/code-MIT-lightgrey)
 
@@ -28,7 +28,7 @@ words, including steps he later dropped and limits he stated on his own theory.
 
 [Maxwell in print and in Lean](docs/reading/README.md) covers the 101 numbered papers, both
 Treatise editions and the companion books. The [proof index](docs/reading/Proofs.md) links
-to all 311 audited declarations. [Verification](results/2026-12-12/README.md) includes the local
+to 313 named results. The earlier 311-name [verification](results/2026-12-12/README.md) includes the local
 build, full module replay, scope and outstanding source work.
 
 The added modules cover cooling, coupled circuits, dielectric recovery, successive releases,
@@ -54,7 +54,7 @@ current sheets, turning points and the Cavendish notes. Modern consequences are 
 
 ## What is proved
 
-All with no `sorry`; `scripts/Axioms.lean` audits 311 theorems (`propext`, `Classical.choice`,
+All with no `sorry`; `scripts/Axioms.lean` audits 313 named results (`propext`, `Classical.choice`,
 `Quot.sound` only).
 
 | Maxwell | Lean name | File |
@@ -157,10 +157,12 @@ proved theorem *about* the statement:
 ## Build
 
 ```
-lake exe cache get   # Mathlib pin 1b1ccf4b088b32fa3f23f2de1127433254a81e1e
+lake exe cache get   # Mathlib pin fc4f59e577feb1a4956671bc04ac18aaaf8cd842
 lake build
 ./scripts/check_axioms.sh
-python3 scripts/check_sources.py   # re-locate every quotation of Maxwell/Sources.lean in its scan
+bash scripts/replay_all.sh
+python3 scripts/check_coverage.py
+python3 scripts/check_sources.py --gate   # re-locate every quotation of Maxwell/Sources.lean in its scan
 ```
 
 ## Sources

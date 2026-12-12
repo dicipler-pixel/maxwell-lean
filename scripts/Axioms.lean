@@ -5,9 +5,8 @@ import Maxwell.Statements
 `Quot.sound`. `scripts/check_axioms.sh` fails if anything else (e.g. `sorryAx`) appears.
 
 The list below covers every `theorem` and `lemma` of the library, `Statements` included (it is not
-imported by the root module, hence the second import). Generated, not curated: with
-`grep -rhoE '^(theorem|lemma) +[A-Za-z0-9_.”'\'' +]*' Maxwell | awk '{print $2}' | sort -u` one can
-diff this list against the sources, so a new theorem cannot be forgotten. -/
+imported by the root module, hence the second import). Run scripts/check_coverage.py to compare named declarations,
+including attributed lemmas, with this audit list. -/
 
 #print axioms Maxwell.sq_eq
 #print axioms Maxwell.sq_nonneg'
@@ -320,3 +319,6 @@ diff this list against the sources, so a new theorem cannot be forgotten. -/
 #print axioms Maxwell.art330_two_runs
 #print axioms Maxwell.art735_turning_identity
 #print axioms Maxwell.art735_equilibrium
+
+#print axioms Maxwell.planeCoord_one_zero
+#print axioms Maxwell.planeCoord_zero_one
