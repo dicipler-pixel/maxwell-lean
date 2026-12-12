@@ -76,13 +76,13 @@ computation: on the shell the volume term vanishes because `Δ_x(1/‖x−y‖) 
 
 section Shell
 
-/-- The truncated potential: the Newtonian potential with the cube of radius `ε` about `x`
-excised (a ball would do; a cube matches Mathlib's box divergence theorem). -/
+/-- The truncated potential: the Newtonian potential with the open Euclidean ball of radius `ε` about `x`
+excised. The cube argument above would require a separate comparison. -/
 noncomputable def truncatedPotential (C : Vec3 → Vec3) (i : Fin 3) (ε : ℝ) (x : Vec3) : ℝ :=
   ∫ y in {y : Vec3 | ε ≤ eNorm (x - y)}, C y i * newtonKernel y x
 
-/-- **The ε-shell input**, with no reference to `∇²P = 4πC`: the truncated potentials converge to
-the potential in `C²` at every point, and their Laplacians converge to the solid-angle term. -/
+/-- **The ε-shell input**, with no reference to `∇²P = 4πC`: the three diagonal second partials converge
+pointwise to those of the potential, and the Laplacians converge to the solid-angle term. -/
 def NewtonianPotentialShellLimit : Prop :=
   ∀ (C : Vec3 → Vec3) (i : Fin 3), ContDiff ℝ ⊤ C → HasCompactSupport C →
     (∀ x, Tendsto (fun ε : ℝ => maxwellNabla2 (truncatedPotential C i ε) x)

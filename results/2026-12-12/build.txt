@@ -1,0 +1,6 @@
+warning: manifest out of date: source kind (git/path) of dependency 'mathlib' changed; use `lake update mathlib` to update it
+✔ [5838/5846] Built Maxwell.Treatise.TurningPoints (3.2s)
+⚠ [5840/5846] Built Maxwell.Statements (3.7s)
+⚠ [5842/5846] Built Maxwell.Treatise.RecoveryArea (4.1s)
+✔ [5844/5846] Built Maxwell (3.5s)
+Build completed successfully (5846 jobs).

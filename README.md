@@ -24,6 +24,16 @@ Gaussian-style units with explicit `4π`, with the four fields `E`, `D`, `B`, `H
 and media allowed. Each of his claims is set out in the strongest form that still matches his
 words, including steps he later dropped and limits he stated on his own theory.
 
+## Reading and proof register
+
+[Maxwell in print and in Lean](docs/reading/README.md) covers the 101 numbered papers, both
+Treatise editions and the companion books. The [proof index](docs/reading/Proofs.md) links
+to all 311 audited declarations. [Verification](results/2026-12-12/README.md) includes the local
+build, full module replay, scope and outstanding source work.
+
+The added modules cover cooling, coupled circuits, dielectric recovery, successive releases,
+current sheets, turning points and the Cavendish notes. Modern consequences are labelled separately.
+
 ## Fidelity rules
 
 1. Every formal statement cites the work, edition, article or section, page in the edition
@@ -44,7 +54,7 @@ words, including steps he later dropped and limits he stated on his own theory.
 
 ## What is proved
 
-All with no `sorry`; `scripts/Axioms.lean` audits 85 theorems (`propext`, `Classical.choice`,
+All with no `sorry`; `scripts/Axioms.lean` audits 311 theorems (`propext`, `Classical.choice`,
 `Quot.sound` only).
 
 | Maxwell | Lean name | File |
