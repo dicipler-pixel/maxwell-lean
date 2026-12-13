@@ -27,3 +27,16 @@ Use Python 3.12 with assertions enabled in this folder. For the rational example
 The full replay runs eight scripts, including 16,016 linear programs, the integral error checks and a million generated mixtures. It retains all intermediate files in a new output directory. Omit the output option for a temporary directory. The three CSVs are compared cell by cell as text. Differences in solver or floating-point versions may require inspecting the residuals before interpretation. The test of the Jacobian polynomial at a rational substitution is a finite diagnostic. The general argument is in the note.
 
 These are AI-assisted written arguments and numerical checks for a modern extension. Only the linked Lean results carry kernel verification. No attribution of the inverse design to Maxwell or claim of priority is intended.
+
+### Saved numerical output
+
+The 13 December 2026 replay used Python 3.12.16 and the five exact versions in
+[requirements.txt](requirements.txt). It reproduced the three tables and the
+exact example. The [rational brackets](logs/maxwell.log) and
+[solver diagnostics](logs/profile.log) are copies of the corresponding
+standard output files. Compare a fresh run from this directory with
+
+    cmp my-run/maxwell.txt logs/maxwell.log
+    cmp my-run/profile.txt logs/profile.log
+
+These are local Python checks, independent of the Lean CI run.

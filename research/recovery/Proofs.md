@@ -29,7 +29,7 @@ A and B give R_A=(exp(−t/3)−exp(−t))/4 and R_B=(exp(−t/4)−exp(−t))/6
 
     12(R_A − R_B) = x³(1−x)(x + x² + ⋯ + x⁸ − 2).
 
-The last factor increases strictly on (0,1), with endpoints −2 and 6. Its unique zero is below 9/10 since the first three terms there already sum to more than 2. At t=1, x>11/12. Thus A starts above B after zero and falls below B after their only positive crossing at approximately 4.688673352012. For an exact bracket see logs/maxwell.log, which gives rational bounds on x. This is a bad time to probe that pair.
+The last factor increases strictly on (0,1), with endpoints −2 and 6. Its unique zero is below 9/10 since the first three terms there already sum to more than 2. At t=1, x>11/12. Thus A starts above B after zero and falls below B after their only positive crossing at approximately 4.688673352012. For an exact bracket see [the rational bracket](logs/maxwell.log), which gives rational bounds on x. This is a bad time to probe that pair.
 
 ## M3 · A stronger ambiguity survives every time sample
 
@@ -108,7 +108,7 @@ A useful converse holds with at most K distinct visible times per model. The dif
 
 ## M7 · Numerical scope
 
-In design.py the reference is A. At T=2 and per-reading tolerance 0.001, the 16 R samples admitted 905 of 1,001 candidate means on the chosen grid. Adding one S reading reduced this to 21. Two endpoints plus the S average admitted 19. Read grid.csv for other tolerances, times and results. The upper endpoint 2.3 is a search limit. Solver residuals are in logs/profile.log. These are finite numerical comparisons. The identities above and the finite-data counterexamples carry the analytic claims.
+In design.py the reference is A. At T=2 and per-reading tolerance 0.001, the 16 R samples admitted 905 of 1,001 candidate means on the chosen grid. Adding one S reading reduced this to 21. Two endpoints plus the S average admitted 19. Read [grid.csv](expected/grid.csv) for other tolerances, times and results. The upper endpoint 2.3 is a search limit. Solver residuals are in [the solver log](logs/profile.log). These are finite numerical comparisons. The identities above and the finite-data counterexamples carry the analytic claims.
 
 The one-million-mixture stress test and eight million endpoint error combinations in envelope.py provide checks to floating precision. They do not imply experimental precision. The tiny excess of the floating worst ratio over 1 is recorded. The exact bound follows from the quotient algebra. A near-invisible split around 2 by ±0.001 with total weight 1/2 gives only about 4.60×10⁻⁸ maximum normalized change on the tested grid. This is why a mathematically distinct layer may be unrecoverable.
 
