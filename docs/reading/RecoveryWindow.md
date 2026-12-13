@@ -26,3 +26,5 @@ For weights 1/2 at times 1 and 3 the mean is 2. For weights 3/4 and 1/4 at those
 [RecoveryWindow.lean](../../Maxwell/Modern/RecoveryWindow.lean) has three steps. `recovery_gate_algebra` proves the strict denominator and quotient for general remaining fractions below one. `recovery_pulse_integral` evaluates the interval integral. `recovery_mean_from_finite_window` combines them with the existing response. The hypotheses suffice for the weighted sum without imposing normalization. The physical interpretation as a mean needs normalized weights.
 
 The new identity is a modern consequence of a specified model. Maxwell is not credited with proposing the inverse experiment. No claim of historical priority, microscopic trapping, or uniqueness from noisy observations follows. AI assistance was used to derive and check the argument and to prepare the Lean source.
+
+[Modern sampling note and replay](../../research/recovery/README.md) examine the additional readings needed to identify a finite mixture. The sampling argument is a written extension.
