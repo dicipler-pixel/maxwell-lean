@@ -1,0 +1,4 @@
+Art. 281 two branches: current 1 voltages 2 1
+Art. 329 two layers: eq24 vs 1892 note coefficients ([Fraction(-3, 10), Fraction(3, 10)], [Fraction(-3, 160), Fraction(3, 160)])
+Art. 330 two layers: eq29, printed 1873 eq30, eq31 (Fraction(-9, 10), Fraction(9, 10), Fraction(-9, 10))
+Three-layer inputs: 19683 disagreements with printed 1892 note: 18144

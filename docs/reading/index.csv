@@ -1,0 +1,102 @@
+No,Volume,Line,Short label,Reading question
+1,1,1251,Oval curves,What stays fixed while several focal distances change?
+2,1,1375,Rolling curves,Which two arcs must have equal lengths at contact?
+3,1,2667,Elastic equilibrium,Can an equilibrated stress come from a compatible displacement?
+4,1,5495,Bending surfaces,Which distances survive bending without stretching?
+5,1,7262,Descent with resistance,How does the drag law select a speed?
+6,1,7430,Colour blindness,Which formerly distinct mixtures become equivalent?
+7,1,7722,Colour experiments,What does equality on a spinning disc measure?
+8,1,9163,Faraday’s lines,Which equations survive when the fluid analogy is dropped?
+9,1,12831,Platometer,How does rolling accumulate area?
+10,1,13210,Elementary optics,Which rays are sufficient to determine an image?
+11,1,13302,Drawing force lines,How is a field turned into a construction?
+12,1,13337,Central retinal sensitivity,Does the detector change across the visual field?
+13,1,13367,Blue and yellow,How do light mixtures differ from mixed pigments?
+14,1,13579,Poinsot apparatus,What moves when the angular momentum is fixed?
+15,1,13632,Dynamical top,What separates wobble from steady rotation?
+16,1,14337,Colour perception,Which matches can an observer reproduce?
+17,1,15471,General laws of optics,How does a change of reference planes affect the construction?
+18,1,16209,Theories of Saturn,Which observations constrain the constitution of the rings?
+19,1,16275,Saturn stability,Can two stable wave systems destabilize each other?
+20,1,20912,Dynamical gases,Which independence assumption leads to the velocity distribution?
+21,1,22605,Compound colours,How does a spectrum project onto three measurements?
+22,1,25100,Three primaries,What does moving a primary across a colour equation mean?
+23,1,25339,Physical lines of force,What can an idle wheel transmit and where is the model provisional?
+24,1,28570,Reciprocal figures,How does force balance become polygon closure?
+25,1,29084,Dynamical field,Which measured velocity links electromagnetism and light?
+26,1,32761,Stiffness of frames,When can constraint counts miss a mechanism?
+27,2,314,Viscosity of gases,What changes with pressure in the apparatus?
+28,2,1983,Dynamical gas theory,How does a stress imbalance relax after shearing stops?
+29,2,4825,Mechanical maintenance of currents,Where does the electrical work enter the mechanical budget?
+30,2,5144,Spherical envelope,What supports a load on a curved surface?
+31,2,5632,Pure spectrum,How do slit and prism geometry limit separation?
+32,2,5832,Stereograms,How does each viewpoint encode the same surface?
+33,2,5868,Spatial reciprocals,How does Airy’s function encode equilibrium?
+34,2,6023,Governors,When does correction grow into hunting?
+35,2,6836,Induction experiment,Which parts of the circuit move?
+36,2,7035,Electrical units,What independent measurements fix the velocity ratio?
+37,2,8093,Cyclide,Which curves organize the optical construction?
+38,2,8889,Bow on ice,What observation distinguishes candidate ray paths?
+39,2,8919,Frames and diagrams,Which geometry allows a stress without an external load?
+40,2,11348,Fluid displacement,What remains after a body passes?
+41,2,11590,Section address,What work can a mathematical analogy do?
+42,2,12271,Colour across the retina,Would moving the observation point change a match?
+43,2,12368,Hills and dales,How are peaks and basins connected through passes?
+44,2,12711,Experimental physics,What is learned by building an instrument?
+45,2,13360,Conjugate functions,Which boundary data survive a map?
+46,2,13403,Classification of quantities,Which quantities depend on orientation?
+47,2,13830,Colour vision,What is the difference between a stimulus and a sensation?
+48,2,14404,Mean distance,Why average logarithms in induction calculations?
+49,2,14675,Induction in a sheet,How does an image encode decay?
+50,2,15185,Angle preservation,How restrictive is conformality in three dimensions?
+51,2,15354,Thomson review,Which parts are Maxwell’s assessment of another author?
+52,2,15629,Connected systems,Which constraints enter the equations of motion?
+53,2,15713,Discontinuous variations,What conditions are needed at a jump?
+54,2,15750,Action at a distance,What would count as evidence about mediation?
+55,2,16317,Thomson and Tait,How are kinematics and dynamics separated?
+56,2,16509,Electrified conductors,What does reciprocity mean for a quadratic energy?
+57,2,16661,Focal lines,How can one narrow pencil have two foci?
+58,2,16986,Challis review,What test would discriminate rival mechanisms?
+59,2,17200,Loschmidt diffusion,How does a transport measurement constrain collisions?
+60,2,17635,Final molecular state,What is assumed about eventual mixing?
+61,2,17833,Faraday portrait,Which experiments changed the questions?
+62,2,18099,Molecules,What could establish equality of molecular properties?
+63,2,19031,Flow birefringence,Can optical response reveal stress during motion?
+64,2,19119,Hamilton’s function,What can derivatives of one function recover?
+65,2,19736,Geometrical optics,What is shared by rays and mechanics?
+66,2,19805,Plateau review,How do boundary conditions select soap films?
+67,2,20097,Grove review,What is conserved when forms of work change?
+68,2,20338,Kirchhoff geometry,How does a graph encode independent equations?
+69,2,20368,Van der Waals review,How is continuity between phases represented?
+70,2,20737,Motion of the eye,What is directly measured about the rotation centre?
+71,2,20811,Molecular evidence,Which predictions rely on a collision model?
+72,2,21729,Optical instruments,How does a characteristic function describe an instrument?
+73,2,22073,Atom,Which claims are definitions and which are empirical?
+74,2,23868,Attraction,How is a field reconstructed from sources?
+75,2,24139,Bow’s method,How do labels prevent incorrect force assignments?
+76,2,24370,Gibbs equilibrium,What can coexist under the same imposed conditions?
+77,2,24496,Absorbing media,How does temporary uptake affect passage?
+78,2,24641,Scientific apparatus,Which parts of the instrument select the observable?
+79,2,25520,Fluid instruments,What does a reading require by way of calibration?
+80,2,25730,Whewell review,How does historical reconstruction differ from proof?
+81,2,25935,Ohm’s law,How can proportionality be tested independently of units?
+82,2,26140,Lightning,What role does a conducting boundary play in the historical argument?
+83,2,26244,Capillary action,Which curvature balances a pressure difference?
+84,2,28912,Helmholtz,Which contributions does Maxwell single out?
+85,2,29211,Attraction paradox,Does the limiting process change the answer?
+86,2,29448,Multiple integration,Which moments does a quadrature rule reproduce?
+87,2,29813,Cavendish papers,How does an editor recover an unpublished experiment?
+88,2,29979,Constitution of bodies,Can a sequence of holds reverse a released displacement twice?
+89,2,30411,Diffusion,What specifies the direction and rate of mixing?
+90,2,31421,Diagrams,Which relations are preserved by the representation?
+91,2,32036,Tait review,Which thermodynamic conventions matter?
+92,2,32574,Cylinder and disk,How do ends and edges alter capacitance?
+93,2,32997,Rarefied gases,How can unequal temperature generate stress?
+94,2,34558,Boltzmann’s theorem,What is needed to justify averaging energy across modes?
+95,2,36035,Telephone,Which features of motion survive transmission?
+96,2,36676,Paradoxical philosophy,Where does a model become speculation?
+97,2,36982,Ether,Which properties were inferred from optical data?
+98,2,37551,Natural philosophy review,Which assumptions survive revision?
+99,2,37988,Faraday biography,How does the later account complement paper 61?
+100,2,38360,Special reports,Who should compile a field’s state of knowledge?
+101,2,38462,Harmonic analysis,How do two travelling waves form a stationary mode?

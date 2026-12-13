@@ -13,3 +13,11 @@ import Maxwell.Treatise.BoxComplex
 import Maxwell.Treatise.GaugeLinearFunctional
 import Maxwell.Treatise.NewtonianPotential
 import Maxwell.Treatise.NewtonianPotentialC1
+import Maxwell.Treatise.Absorption
+import Maxwell.Treatise.Release
+import Maxwell.Treatise.CurrentSheet
+import Maxwell.Heat
+import Maxwell.Cavendish
+import Maxwell.Circuits
+import Maxwell.Treatise.RecoveryArea
+import Maxwell.Treatise.TurningPoints

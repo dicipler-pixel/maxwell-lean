@@ -71,9 +71,10 @@ def Art634KineticEnergy {ι : Type} [Fintype ι] (A J : Vec3 → Vec3) (γ γ' :
 /-- **Maxwell's construction (Art. 616, eqs. (5)–(7), p. 235), with later rigor for
 existence and regularity.** Art. 616 does not merely suppose `χ = 0`. It constructs
 `F′` as the potential of the current and `χ = (1/4π) ∭ J/r dx dy dz` (his `J = div 𝔄`,
-eq. (2), not the current; this printed form of `χ` is the 1892 3rd edition's, per Grey's review,
-and the 1873 first-edition formulas differ), then takes `F = F′ − dχ/dx`, so that `J` vanishes, and afterwards
-"if we suppose it to be zero everywhere, `J` will also be zero everywhere." The proposition
+eq. (2), distinguished from the current). Compare 1873 vol. II errata for p. 235
+and 1881 vol. II, pp. 237–238 (treatiseonelect02maxwrich). In the second edition
+the relation `F = F′ − dχ/dx` rearranges to `F′ = F + dχ/dx`. The primed potential
+is the solenoidal one. The proposition
 below is the existence of some
 `χ` making `div (𝔄 + ∇χ) = 0`; the general existence and regularity proof (beyond his integral
 formula) is later analysis. The proved theorems `art616_induction_unchanged` and
@@ -99,14 +100,14 @@ solenoidal `𝔄` exists. The scalar `μ` is uniform: Art. 615 retains "the coef
 remembering that its value is unity in the electromagnetic system", and Art. 616 (p. 235):
 "According to our hypothesis `a, b, c` are identical with `μα, μβ, μγ` respectively."
 Existence is the construction of Art. 616 eqs. (5)–(7) (`𝔄 = μ ∭ C/r`; the 1873 printing of
-Art. 617 has `1/μ` in front of the integral, which is inconsistent with `∇²𝔄 = 4πμC`);
+Art. 617 has `1/μ` in front of the integral, which is inconsistent with `∇²𝔄 = 4πμC`.
+The 1881 edition, vol. II, p. 238, prints `μ` instead);
 uniqueness is Art. 617. Smoothness, compact support, and the precise function space are later
 rigor.
 
-Proved so far (`Maxwell.Treatise.VectorPotential`): `art617_difference` (two solutions differ by
-a decaying harmonic, solenoidal field) and `art617_unique_of_liouville` (uniqueness, given a
-Liouville statement for `ℝ³` that Mathlib does not yet have). Existence needs the Newtonian
-potential, also not yet in Mathlib. The Prop stays open. -/
+The uniqueness half is proved in `Maxwell.Treatise.VectorPotential` by
+`art617_solution_subsingleton`, using the local Liouville proof. The existence half
+still requires a Poisson construction. See `art617Uniqueness_of_exists` below. -/
 def Art617Uniqueness : Prop :=
   ∀ (μ : ℝ) (C : Vec3 → Vec3), ContDiff ℝ ⊤ C → HasCompactSupport C →
     (∀ x, div C x = 0) →

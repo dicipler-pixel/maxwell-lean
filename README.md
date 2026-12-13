@@ -24,6 +24,16 @@ Gaussian-style units with explicit `4π`, with the four fields `E`, `D`, `B`, `H
 and media allowed. Each of his claims is set out in the strongest form that still matches his
 words, including steps he later dropped and limits he stated on his own theory.
 
+## Reading and proof register
+
+[Maxwell in print and in Lean](docs/reading/README.md) covers the 101 numbered papers, both
+Treatise editions and the companion books. The [proof index](docs/reading/Proofs.md) links
+to 313 named results. The [pinned CI record](results/2026-12-12/README.md) links the original
+build, full module replay, axiom audit and outstanding source work to run 49132593302.
+
+The added modules cover cooling, coupled circuits, dielectric recovery, successive releases,
+current sheets, turning points and the Cavendish notes. Modern consequences are labelled separately.
+
 ## Fidelity rules
 
 1. Every formal statement cites the work, edition, article or section, page in the edition
@@ -44,7 +54,7 @@ words, including steps he later dropped and limits he stated on his own theory.
 
 ## What is proved
 
-All with no `sorry`; `scripts/Axioms.lean` audits 85 theorems (`propext`, `Classical.choice`,
+All with no `sorry`; `scripts/Axioms.lean` audits 313 named results (`propext`, `Classical.choice`,
 `Quot.sound` only).
 
 | Maxwell | Lean name | File |
@@ -150,6 +160,8 @@ proved theorem *about* the statement:
 lake exe cache get   # Mathlib pin fc4f59e577feb1a4956671bc04ac18aaaf8cd842
 lake build
 ./scripts/check_axioms.sh
+bash scripts/replay_all.sh
+python3 scripts/check_coverage.py
 python3 scripts/check_sources.py   # re-locate every quotation of Maxwell/Sources.lean in its scan
 ```
 

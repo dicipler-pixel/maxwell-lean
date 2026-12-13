@@ -5,9 +5,8 @@ import Maxwell.Statements
 `Quot.sound`. `scripts/check_axioms.sh` fails if anything else (e.g. `sorryAx`) appears.
 
 The list below covers every `theorem` and `lemma` of the library, `Statements` included (it is not
-imported by the root module, hence the second import). Generated, not curated: with
-`grep -rhoE '^(theorem|lemma) +[A-Za-z0-9_.”'\'' +]*' Maxwell | awk '{print $2}' | sort -u` one can
-diff this list against the sources, so a new theorem cannot be forgotten. -/
+imported by the root module, hence the second import). Run scripts/check_coverage.py to compare named declarations,
+including attributed lemmas, with this audit list. -/
 
 #print axioms Maxwell.sq_eq
 #print axioms Maxwell.sq_nonneg'
@@ -293,3 +292,33 @@ diff this list against the sources, so a new theorem cannot be forgotten. -/
 #print axioms Maxwell.art617_uniqueness
 #print axioms Maxwell.art617_solution_subsingleton
 #print axioms Maxwell.art617_existsUnique_zero
+#print axioms Maxwell.cavendish16_capacity_identity
+#print axioms Maxwell.cavendish16_capacity_ge
+#print axioms Maxwell.cavendish16_capacity_gt
+#print axioms Maxwell.heat_fundamental_limit
+#print axioms Maxwell.circuit_discriminant
+#print axioms Maxwell.circuit_negative
+#print axioms Maxwell.circuit_two_rates
+#print axioms Maxwell.art329_zero
+#print axioms Maxwell.art329_center
+#print axioms Maxwell.art329_recovery
+#print axioms Maxwell.art330_signed
+#print axioms Maxwell.art330_printed_opposite
+#print axioms Maxwell.art330_counterexample
+#print axioms Maxwell.art330_negative
+#print axioms Maxwell.dynamical90_balance
+#print axioms Maxwell.dynamical90_missing_resistance
+#print axioms Maxwell.art659_normal
+#print axioms Maxwell.art659_amplitude
+#print axioms Maxwell.art659_image
+#print axioms Maxwell.art334_discharge
+#print axioms Maxwell.art334_budget
+#print axioms Maxwell.art334_total
+#print axioms Maxwell.art329_integral
+#print axioms Maxwell.art329_area
+#print axioms Maxwell.art330_two_runs
+#print axioms Maxwell.art735_turning_identity
+#print axioms Maxwell.art735_equilibrium
+
+#print axioms Maxwell.planeCoord_one_zero
+#print axioms Maxwell.planeCoord_zero_one

@@ -1,0 +1,27 @@
+OK      art107                         [electricandmagne01maxwrich p. 127]  270 chars, 1.00 found
+OK      art107_illustration            [electricandmagne01maxwrich p. 128]  120 chars, 1.00 found
+OK      art110                         [electricandmagne01maxwrich p. 132]  192 chars, 1.00 found
+OK      art111                         [electricandmagne01maxwrich p. 132]  212 chars, 1.00 found
+PARTIAL art111_energy                  [electricandmagne01maxwrich p. 134]  340 chars, 0.88 found
+PARTIAL art105_1881                    [treatiseonelectr01maxwrich p. 147]  225 chars, 0.80 found
+PARTIAL art645                         [electricandmagne02maxwrich pp. 257–258]  675 chars, 0.88 found
+OK      art645_superposition           [electricandmagne02maxwrich p. 258]  187 chars, 1.00 found
+OK      art644                         [electricandmagne02maxwrich p. 257]  211 chars, 1.00 found
+PARTIAL art636                         [electricandmagne02maxwrich p. 249]  238 chars, 0.60 found
+OK      art631                         [electricandmagne02maxwrich p. 247]  210 chars, 1.00 found
+OK      dyn1865_s73                    [scientificpapers01maxwuoft p. 564]   78 chars, 1.00 found
+OK      dyn1865_s74                    [scientificpapers01maxwuoft p. 564]  739 chars, 1.00 found
+OK      dyn1865_s82                    [scientificpapers01maxwuoft pp. 570–571]  132 chars, 1.00 found
+OK      art866                         [electricandmagne02maxwrich pp. 437–438]  156 chars, 1.00 found
+OK      art549                         [electricandmagne02maxwrich p. 181]  310 chars, 1.00 found
+PARTIAL art574_575                     [electricandmagne02maxwrich pp. 200–202]  256 chars, 0.82 found
+OK      art574_current                 [electricandmagne02maxwrich pp. 201–202]  176 chars, 1.00 found
+PARTIAL art590                         [electricandmagne02maxwrich p. 214]  332 chars, 0.80 found
+PARTIAL dyn1865_s57_58                 [scientificpapers01maxwuoft pp. 555–556]  242 chars, 0.73 found
+PARTIAL art616                         [electricandmagne02maxwrich p. 235]  134 chars, 0.80 found
+OK      art377                         [electricandmagne02maxwrich p. 4]   67 chars, 1.00 found
+OK      art832                         [electricandmagne02maxwrich p. 418]  198 chars, 1.00 found
+OK      physicalLines1861_provisional  [scientificpapers01maxwuoft p. 486]   71 chars, 1.00 found
+
+24 records: 16 OK, 8 PARTIAL, 0 MISS
+PARTIAL (OCR damage; check the page image): art111_energy, art105_1881, art645, art636, art574_575, art590, dyn1865_s57_58, art616
