@@ -162,7 +162,7 @@ lake build
 ./scripts/check_axioms.sh
 bash scripts/replay_all.sh
 python3 scripts/check_coverage.py
-python3 scripts/check_sources.py   # re-locate every quotation of Maxwell/Sources.lean in its scan
+python3 scripts/check_sources.py --gate   # re-locate every quotation of Maxwell/Sources.lean in its scan
 ```
 
 ## Sources
