@@ -1,3 +1,4 @@
+-- Historical snapshot, not built. Superseded for builds by Maxwell/Treatise/BoxComplex.lean. See results/swarm/README.md for exceptions.
 /-
 Copyright (c) 2026 Jeromie Beasley. Released under the MIT license (see LICENSE).
 -/

@@ -1,3 +1,4 @@
+-- Historical snapshot, not built. Superseded for builds by scripts/Axioms.lean. See results/swarm/README.md for exceptions.
 import Audit
 
 #print axioms Maxwell.pd_axis_apply
