@@ -90,9 +90,25 @@ def main() -> int:
     ap.add_argument("--cache", default=os.path.join(".scratch", "sources"))
     ap.add_argument("--strict", action="store_true", help="exit 1 on PARTIAL too")
     ap.add_argument("--verbose", "-v", action="store_true")
+    ap.add_argument("--gate", action="store_true", help="require full OCR matches for new or edited records")
     args = ap.parse_args()
 
     records = parse_sources(args.sources)
+    if args.gate:
+        import hashlib, json, pathlib
+        old = json.loads(pathlib.Path(__file__).with_name("source_baseline.json").read_text())
+        names = [r["name"] for r in records]
+        raw = pathlib.Path(args.sources).read_text()
+        declared = re.findall(r"\bdef\s+(\w+)\s*:\s*Source\s*:=", raw)
+        register = re.search(r"def allSources\s*:\s*List Source\s*:=\s*\[([^\]]*)\]", raw)
+        listed = [x.strip() for x in register[1].split(",")] if register else []
+        if (sorted(names) != sorted(listed) or names != declared or len(names) != len(set(names)) or set(old) - set(names)
+                or any(not all(r.values()) or not normalise(r["quote"]) for r in records)):
+            sys.exit("missing, duplicate, empty or unparsed source record")
+        def known_partial(r):
+            digest = hashlib.sha256(json.dumps(r, sort_keys=True).encode()).hexdigest()
+            return old.get(r["name"]) == digest
+
     if not records:
         print(f"no Source records found in {args.sources}", file=sys.stderr)
         return 2
@@ -112,6 +128,10 @@ def main() -> int:
             verdict = "OK" if cov == 1.0 else "MISS"
         else:
             verdict = "OK" if cov >= 0.95 else "PARTIAL" if cov >= 0.5 else "MISS"
+        if args.gate and verdict == "PARTIAL" and not known_partial(rec):
+            print("New or changed quotation needs review:", rec["name"], file=sys.stderr)
+            counts["MISS"].append(rec["name"])
+            continue
         counts[verdict].append(rec["name"])
         print(f"{verdict:<7} {rec['name']:<30} [{scan} {rec['page']}] "
               f"{len(quote):>4} chars, {cov:.2f} found")

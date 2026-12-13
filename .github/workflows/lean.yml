@@ -49,6 +49,9 @@ jobs:
             echo "::error::new axiom declared"; exit 1
           fi
 
+      - name: Compare named declarations with the audit list
+        run: python3 scripts/check_coverage.py
+
       - name: Build every module
         run: |
           set -euo pipefail
@@ -58,15 +61,16 @@ jobs:
           fi
 
       - name: Replay every module in the independent kernel checker
-        run: |
-          set -euo pipefail
-          for m in Basic Sources Treatise.ElectrostaticStress Treatise.MagneticStress Treatise.Energy Treatise.RadiationPressure Treatise.ElectromotiveForce Treatise.VectorPotential Statements; do
-            echo "== Maxwell.$m"
-            lake env leanchecker "Maxwell.$m"
-          done
+        run: bash scripts/replay_all.sh | tee replay.log
+        shell: bash
+
+      - name: Verify all registered quotations against OCR
+        shell: bash
+        run: python3 scripts/check_sources.py --gate | tee sources.log
 
       - name: Axiom audit
-        run: ./scripts/check_axioms.sh
+        shell: bash
+        run: bash scripts/check_axioms.sh | tee axioms.log
 
       - name: Keep the build log
         if: always()
@@ -74,6 +78,10 @@ jobs:
         with:
           name: lean-evidence
           path: |
+            replay.log
+            sources.log
+            axioms.log
+            lean-toolchain
             build.log
             lake-manifest.json
           if-no-files-found: warn

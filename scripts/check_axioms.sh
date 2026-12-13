@@ -3,7 +3,7 @@
 set -euo pipefail
 out=$(lake env lean scripts/Axioms.lean 2>&1)
 echo "$out"
-n=$(grep -c "depends on axioms" <<<"$out" || true)
+n=$(grep -Ec "depends on axioms|does not depend on any axioms" <<<"$out" || true)
 expected=$(grep -c "^#print axioms" scripts/Axioms.lean)
 if [ "$n" -ne "$expected" ]; then
   echo "expected $expected axiom reports, got $n"; exit 1
