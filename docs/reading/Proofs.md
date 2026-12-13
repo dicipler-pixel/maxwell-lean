@@ -377,3 +377,9 @@ Source links for the named declarations in the axiom audit. A declaration can be
 - [`Maxwell.art617_uniqueness`](../../Maxwell/Treatise/VectorPotential.lean#L551)
 - [`Maxwell.art617_solution_subsingleton`](../../Maxwell/Treatise/VectorPotential.lean#L562)
 - [`Maxwell.art617_existsUnique_zero`](../../Maxwell/Treatise/VectorPotential.lean#L572)
+
+## Maxwell/Modern/RecoveryWindow.lean
+
+- [`Maxwell.recovery_gate_algebra`](../../Maxwell/Modern/RecoveryWindow.lean#L24)
+- [`Maxwell.recovery_pulse_integral`](../../Maxwell/Modern/RecoveryWindow.lean#L75)
+- [`Maxwell.recovery_mean_from_finite_window`](../../Maxwell/Modern/RecoveryWindow.lean#L105)

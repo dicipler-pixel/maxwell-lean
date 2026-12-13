@@ -28,11 +28,13 @@ words, including steps he later dropped and limits he stated on his own theory.
 
 [Maxwell in print and in Lean](docs/reading/README.md) covers the 101 numbered papers, both
 Treatise editions and the companion books. The [proof index](docs/reading/Proofs.md) links
-to 313 named results. The earlier 311-name [verification](results/2026-12-12/README.md) includes the local
+to 316 named results. The earlier 311-name [verification](results/2026-12-12/README.md) includes the local
 build, full module replay, scope and outstanding source work.
 
 The added modules cover cooling, coupled circuits, dielectric recovery, successive releases,
 current sheets, turning points and the Cavendish notes. Modern consequences are labelled separately.
+The [finite-window identity](docs/reading/RecoveryWindow.md) adds a second preparation
+to the model in Art. 329 and recovers the weighted time sum.
 
 ## Fidelity rules
 
@@ -54,7 +56,7 @@ current sheets, turning points and the Cavendish notes. Modern consequences are 
 
 ## What is proved
 
-All with no `sorry`; `scripts/Axioms.lean` audits 313 named results (`propext`, `Classical.choice`,
+All with no `sorry`; `scripts/Axioms.lean` audits 316 named results (`propext`, `Classical.choice`,
 `Quot.sound` only).
 
 | Maxwell | Lean name | File |
