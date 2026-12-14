@@ -1,4 +1,3 @@
-warning: manifest out of date: source kind (git/path) of dependency 'mathlib' changed; use `lake update mathlib` to update it
 'Maxwell.sq_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Maxwell.sq_nonneg'' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Maxwell.pd_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -310,4 +309,6 @@ warning: manifest out of date: source kind (git/path) of dependency 'mathlib' ch
 'Maxwell.art330_two_runs' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Maxwell.art735_turning_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Maxwell.art735_equilibrium' depends on axioms: [propext, Classical.choice, Quot.sound]
-axiom audit passed: 311 theorems, standard axioms only
+'Maxwell.planeCoord_one_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maxwell.planeCoord_zero_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+axiom audit passed: 313 theorems, standard axioms only

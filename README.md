@@ -28,8 +28,9 @@ words, including steps he later dropped and limits he stated on his own theory.
 
 [Maxwell in print and in Lean](docs/reading/README.md) covers the 101 numbered papers, both
 Treatise editions and the companion books. The [proof index](docs/reading/Proofs.md) links
-to 316 named results. The earlier 311-name [verification](results/2026-12-12/README.md) includes the local
-build, full module replay, scope and outstanding source work.
+to 316 named results. The [pinned CI record](results/2026-12-12/README.md) covers
+313 of them at the earlier commit 94fe3cd (run 49132593302). The three finite-window
+results require their own build and replay.
 
 The added modules cover cooling, coupled circuits, dielectric recovery, successive releases,
 current sheets, turning points and the Cavendish notes. Modern consequences are labelled separately.
