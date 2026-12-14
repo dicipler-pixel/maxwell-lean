@@ -322,3 +322,6 @@ including attributed lemmas, with this audit list. -/
 
 #print axioms Maxwell.planeCoord_one_zero
 #print axioms Maxwell.planeCoord_zero_one
+#print axioms Maxwell.recovery_gate_algebra
+#print axioms Maxwell.recovery_pulse_integral
+#print axioms Maxwell.recovery_mean_from_finite_window

@@ -21,3 +21,4 @@ import Maxwell.Cavendish
 import Maxwell.Circuits
 import Maxwell.Treatise.RecoveryArea
 import Maxwell.Treatise.TurningPoints
+import Maxwell.Modern.RecoveryWindow
