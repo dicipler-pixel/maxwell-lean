@@ -1,0 +1,23 @@
+status status
+0    16016
+Name: count, dtype: int64 errors 1.238269931036484e-09 9.992306236208425e-10
+Empty DataFrame
+Columns: [T, mode, m, status, opt, actual, constraint_error]
+Index: []
+ T  readings   tol  candidates    lo    hi  runs      intervals
+ 1 endpoints 0.001          32 1.988 2.019     1 1.988 to 2.019
+ 1      gate 0.001          26 1.988 2.013     1 1.988 to 2.013
+ 1   history 0.001         986 1.315 2.300     1   1.315 to 2.3
+ 1 history+S 0.001          28 1.988 2.015     1 1.988 to 2.015
+ 2 endpoints 0.001          46 1.992 2.037     1 1.992 to 2.037
+ 2      gate 0.001          19 1.992 2.010     1  1.992 to 2.01
+ 2   history 0.001         905 1.396 2.300     1   1.396 to 2.3
+ 2 history+S 0.001          21 1.992 2.012     1 1.992 to 2.012
+ 4 endpoints 0.001         115 1.992 2.106     1 1.992 to 2.106
+ 4      gate 0.001          19 1.992 2.010     1  1.992 to 2.01
+ 4   history 0.001         731 1.437 2.167     1 1.437 to 2.167
+ 4 history+S 0.001          24 1.992 2.015     1 1.992 to 2.015
+ 8 endpoints 0.001         305 1.961 2.265     1 1.961 to 2.265
+ 8      gate 0.001          25 1.988 2.012     1 1.988 to 2.012
+ 8   history 0.001         701 1.444 2.144     1 1.444 to 2.144
+ 8 history+S 0.001          56 1.972 2.027     1 1.972 to 2.027

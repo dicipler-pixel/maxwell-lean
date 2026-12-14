@@ -1,0 +1,9 @@
+A mean 75/497 (tau,w) [('1/3', '3/71'), ('1/7', '68/71')]
+P,S,R at log 2 3/160 29/2272 17/2840
+P at 2 log 2 31/20480
+B mean 105/781 (tau,w) [('1/5', '85/213'), ('1/11', '128/213')]
+P,S,R at log 2 3/160 29/2272 17/2840
+P at 2 log 2 19/32768
+interior crossing time approx 0.3276567441160236 of 0.6931471805599453
+rational models 173195 same P,S pairs 1
+exact nonzero determinant polynomial checks K=1..10 passed
