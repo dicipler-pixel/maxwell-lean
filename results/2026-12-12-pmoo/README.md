@@ -16,8 +16,9 @@ axioms only). Two new modules add 39 audited declarations, bringing the library 
   `∀ C i, ContDiff ℝ ⊤ C → HasCompactSupport C → ∀ x, maxwellNabla2 (newtonPotential C i) x = 4π C x i`.
   It is now the *only* missing input of `NewtonianPotentialSolvesPoisson` and (through the existing
   reductions) of `Art617Uniqueness` and `Art616GaugeChoiceAvailable`.
-* `main` is untouched. Work is on the local branch `openmath/maxwell-pmoo` (two commits on top of
-  `b2c95854`) and is pushed as a **fresh topic branch** for review only; nothing is merged.
+* `main` is untouched. Work is on the branch `openmath/maxwell-pmoo` in three commits on top of
+  `b2c95854` (one per mathematical result plus the report bundle), pushed as a **fresh topic
+  branch** for review only; nothing is merged.
 
 ## Base (before editing), reproduced
 
