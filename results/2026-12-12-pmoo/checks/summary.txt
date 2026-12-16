@@ -1,0 +1,4 @@
+.ultramath/smxk8rbg0/m8/Solenoidal.lean EXIT=0
+.ultramath/smxk8rbg0/m5/Convolution.lean EXIT=0
+.ultramath/smxk8rbg0/m7/Solution.lean EXIT=0
+.ultramath/smxk8ujpg/m3/ExponentialRecovery.lean EXIT=0

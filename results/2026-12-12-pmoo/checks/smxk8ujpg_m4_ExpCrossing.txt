@@ -1,0 +1,10 @@
+.ultramath/smxk8ujpg/m4/ExpCrossing.lean:220:20: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+.ultramath/smxk8ujpg/m4/ExpCrossing.lean:220:20: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Maxwell.expSum_zero_subsingleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maxwell.expSum_fin_zero_subsingleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maxwell.exists_recoverySlope329_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maxwell.art329_unique_recovery_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]

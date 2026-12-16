@@ -1,0 +1,47 @@
+Wed Dec 16 00:55:48 UTC 2026
+### install elan
+info: downloading installer
+info: default toolchain set to 'leanprover/lean4:v4.36.0-rc2'
+which lake: /workspace/nucleus/work/projects/p-c1e28406062a4279aca922483c0a99ab/repo/.scratch/elan/bin/lake
+info: downloading https://releases.lean-lang.org/lean4/v4.36.0-rc2/lean-4.36.0-rc2-linux.tar.zst
+info: installing /workspace/nucleus/work/projects/p-c1e28406062a4279aca922483c0a99ab/repo/.scratch/elan/toolchains/leanprover--lean4---v4.36.0-rc2
+toolchain: Lean (version 4.36.0-rc2, x86_64-unknown-linux-gnu, commit b35cb10cf2ced51a2fd1880cfdbf75c71ab7a35a, Release)
+### cache get
+Decompressed 9111 file(s)
+Already decompressed 9111 file(s)
+CACHE_EXIT=0
+### lake build
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Maxwell/Treatise/ExponentialRecovery.lean:591:13: This simp argument is unused:
+  Pi.neg_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18285/18288] Ran Maxwell.Treatise.ExponentialRecovery:irArts
+warning: Maxwell/Treatise/ExponentialRecovery.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [18286/18288] Built Maxwell (3.6s)
+Build completed successfully (18288 jobs).
+BUILD_EXIT=0
+### check_axioms
+EXIT=0
+axiom audit passed: 350 theorems, standard axioms only
+### replay_all
+EXIT=0
+PASS Maxwell.Treatise.VectorPotential
+### check_sources
+
+24 records: 16 OK, 8 PARTIAL, 0 MISS
+PARTIAL (OCR damage; check the page image): art111_energy, art105_1881, art645, art636, art574_575, art590, dyn1865_s57_58, art616
+EXIT=0
+### test_I
+Art. 330 two layers: eq29, printed 1873 eq30, eq31 (Fraction(-9, 10), Fraction(9, 10), Fraction(-9, 10))
+Three-layer inputs: 19683 disagreements with printed 1892 note: 18144
+EXIT=0
+### git diff --check
+EXIT=0
+### placeholder grep
+clean
+clean_axiom
+Wed Dec 16 00:59:07 UTC 2026

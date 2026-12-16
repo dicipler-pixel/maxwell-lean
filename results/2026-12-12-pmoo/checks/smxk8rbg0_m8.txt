@@ -1,0 +1,1 @@
+.ultramath/smxk8rbg0/m8/Solenoidal.lean:1:0: error: failed to read file '/workspace/nucleus/work/projects/p-c1e28406062a4279aca922483c0a99ab/repo/.lake/build/lib/lean/Maxwell/Treatise/NewtonianPotentialC1.olean', incompatible header

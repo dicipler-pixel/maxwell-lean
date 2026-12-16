@@ -1,0 +1,219 @@
+⚠ [4491/4529] Replayed Maxwell.Basic
+warning: Maxwell/Basic.lean: imports `Mathlib.LinearAlgebra.CrossProduct` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Maxwell/Basic.lean: imports `Mathlib.Analysis.Calculus.FDeriv.Symmetric` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Maxwell/Basic.lean: imports `Mathlib.Analysis.Calculus.FDeriv.Mul` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Maxwell/Basic.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4492/4529] Ran Maxwell.Basic:irArts
+warning: Maxwell/Basic.lean: imports `Mathlib.LinearAlgebra.CrossProduct` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Maxwell/Basic.lean: imports `Mathlib.Analysis.Calculus.FDeriv.Symmetric` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Maxwell/Basic.lean: imports `Mathlib.Analysis.Calculus.FDeriv.Mul` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Maxwell/Basic.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5603/5791] Replayed Maxwell.Treatise.ElectrostaticStress
+warning: Maxwell/Treatise/ElectrostaticStress.lean: imports `Mathlib.LinearAlgebra.Matrix.DotProduct` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Maxwell/Treatise/ElectrostaticStress.lean: imports `Mathlib.MeasureTheory.Integral.DivergenceTheorem` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Maxwell/Treatise/ElectrostaticStress.lean:446:43: This simp argument is unused:
+  dotProduct_smul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hu]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Maxwell/Treatise/ElectrostaticStress.lean:460:28: This simp argument is unused:
+  Pi.neg_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Pi.smul_apply, smul_eq_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Maxwell/Treatise/ElectrostaticStress.lean:485:45: This simp argument is unused:
+  cross_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [5604/5791] Ran Maxwell.Treatise.ElectrostaticStress:irArts
+warning: Maxwell/Treatise/ElectrostaticStress.lean: imports `Mathlib.LinearAlgebra.Matrix.DotProduct` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Maxwell/Treatise/ElectrostaticStress.lean: imports `Mathlib.MeasureTheory.Integral.DivergenceTheorem` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5607/5791] Replayed Maxwell.Treatise.Energy
+warning: Maxwell/Treatise/Energy.lean: imports `Mathlib.MeasureTheory.Integral.Bochner.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Maxwell/Treatise/Energy.lean: imports `Mathlib.MeasureTheory.Constructions.Pi` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5608/5791] Ran Maxwell.Treatise.Energy:irArts
+warning: Maxwell/Treatise/Energy.lean: imports `Mathlib.MeasureTheory.Integral.Bochner.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Maxwell/Treatise/Energy.lean: imports `Mathlib.MeasureTheory.Constructions.Pi` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5758/5791] Replayed Maxwell.Treatise.VectorPotential
+warning: Maxwell/Treatise/VectorPotential.lean: imports `Mathlib.Analysis.Calculus.ContDiff.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Maxwell/Treatise/VectorPotential.lean: imports `Mathlib.Analysis.Calculus.Deriv.MeanValue` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Maxwell/Treatise/VectorPotential.lean: imports `Mathlib.Analysis.Calculus.LocalExtr.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Maxwell/Treatise/VectorPotential.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Maxwell/Treatise/VectorPotential.lean:349:23: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Maxwell/Treatise/VectorPotential.lean:356:23: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Maxwell/Treatise/VectorPotential.lean:362:23: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Maxwell/Treatise/VectorPotential.lean:511:30: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Maxwell/Treatise/VectorPotential.lean:515:30: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Maxwell/Treatise/VectorPotential.lean:519:30: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [5759/5791] Ran Maxwell.Treatise.VectorPotential:irArts
+warning: Maxwell/Treatise/VectorPotential.lean: imports `Mathlib.Analysis.Calculus.ContDiff.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Maxwell/Treatise/VectorPotential.lean: imports `Mathlib.Analysis.Calculus.Deriv.MeanValue` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Maxwell/Treatise/VectorPotential.lean: imports `Mathlib.Analysis.Calculus.LocalExtr.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Maxwell/Treatise/VectorPotential.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5760/5791] Replayed Maxwell.Treatise.CircuitFlux
+warning: Maxwell/Treatise/CircuitFlux.lean: imports `Mathlib.MeasureTheory.Integral.DivergenceTheorem` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Maxwell/Treatise/CircuitFlux.lean:395:34: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Maxwell/Treatise/CircuitFlux.lean:406:34: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Maxwell/Treatise/CircuitFlux.lean:406:45: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Maxwell/Treatise/CircuitFlux.lean:418:34: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Maxwell/Treatise/CircuitFlux.lean:418:45: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Maxwell/Treatise/CircuitFlux.lean:418:56: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Maxwell/Treatise/CircuitFlux.lean:430:34: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Maxwell/Treatise/CircuitFlux.lean:430:45: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Maxwell/Treatise/CircuitFlux.lean:430:56: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [5761/5791] Ran Maxwell.Treatise.CircuitFlux:irArts
+warning: Maxwell/Treatise/CircuitFlux.lean: imports `Mathlib.MeasureTheory.Integral.DivergenceTheorem` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5764/5791] Replayed Maxwell.Treatise.BoxComplex
+warning: Maxwell/Treatise/BoxComplex.lean: imports `Mathlib.MeasureTheory.Integral.DivergenceTheorem` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Maxwell/Treatise/BoxComplex.lean: imports `Mathlib.Analysis.SpecialFunctions.Sqrt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Maxwell/Treatise/BoxComplex.lean: imports `Mathlib.Analysis.Calculus.Deriv.Inv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5765/5791] Ran Maxwell.Treatise.BoxComplex:irArts
+warning: Maxwell/Treatise/BoxComplex.lean: imports `Mathlib.MeasureTheory.Integral.DivergenceTheorem` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Maxwell/Treatise/BoxComplex.lean: imports `Mathlib.Analysis.SpecialFunctions.Sqrt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Maxwell/Treatise/BoxComplex.lean: imports `Mathlib.Analysis.Calculus.Deriv.Inv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5777/6281] Replayed Maxwell.Treatise.ElectromotiveForce
+warning: Maxwell/Treatise/ElectromotiveForce.lean: imports `Mathlib.MeasureTheory.Integral.IntegralEqImproper` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5778/6281] Ran Maxwell.Treatise.ElectromotiveForce:irArts
+warning: Maxwell/Treatise/ElectromotiveForce.lean: imports `Mathlib.MeasureTheory.Integral.IntegralEqImproper` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5783/6281] Replayed Maxwell.Treatise.GaugeLinearFunctional
+warning: Maxwell/Treatise/GaugeLinearFunctional.lean: imports `Mathlib.Analysis.Calculus.ContDiff.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Maxwell/Treatise/GaugeLinearFunctional.lean: imports `Mathlib.Analysis.Calculus.Deriv.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Maxwell/Treatise/GaugeLinearFunctional.lean: imports `Mathlib.LinearAlgebra.Matrix.DotProduct` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Maxwell/Treatise/GaugeLinearFunctional.lean: imports `Mathlib.Analysis.SpecialFunctions.SmoothTransition` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5784/6281] Ran Maxwell.Treatise.GaugeLinearFunctional:irArts
+warning: Maxwell/Treatise/GaugeLinearFunctional.lean: imports `Mathlib.Analysis.Calculus.ContDiff.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Maxwell/Treatise/GaugeLinearFunctional.lean: imports `Mathlib.Analysis.Calculus.Deriv.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Maxwell/Treatise/GaugeLinearFunctional.lean: imports `Mathlib.LinearAlgebra.Matrix.DotProduct` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Maxwell/Treatise/GaugeLinearFunctional.lean: imports `Mathlib.Analysis.SpecialFunctions.SmoothTransition` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5785/6281] Replayed Maxwell.Treatise.NewtonianPotential
+warning: Maxwell/Treatise/NewtonianPotential.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Maxwell/Treatise/NewtonianPotential.lean:62:2: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [sq]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Maxwell/Treatise/NewtonianPotential.lean:315:38: Variable name `hx` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [5786/6281] Ran Maxwell.Treatise.NewtonianPotential:irArts
+warning: Maxwell/Treatise/NewtonianPotential.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5789/6281] Replayed Maxwell.Treatise.NewtonianPotentialC1
+warning: Maxwell/Treatise/NewtonianPotentialC1.lean: imports `Mathlib.Analysis.Calculus.ParametricIntegral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Maxwell/Treatise/NewtonianPotentialC1.lean: imports `Mathlib.MeasureTheory.Group.Integral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5790/6281] Ran Maxwell.Treatise.NewtonianPotentialC1:irArts
+warning: Maxwell/Treatise/NewtonianPotentialC1.lean: imports `Mathlib.Analysis.Calculus.ParametricIntegral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Maxwell/Treatise/NewtonianPotentialC1.lean: imports `Mathlib.MeasureTheory.Group.Integral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5835/6281] Replayed Maxwell.Treatise.NewtonianPotentialKernel
+warning: Maxwell/Treatise/NewtonianPotentialKernel.lean: imports `Mathlib.Analysis.Calculus.ContDiff.Convolution` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Maxwell/Treatise/NewtonianPotentialKernel.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Integral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Maxwell/Treatise/NewtonianPotentialKernel.lean: imports `Mathlib.MeasureTheory.Measure.Haar.Unique` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5836/6281] Ran Maxwell.Treatise.NewtonianPotentialKernel:irArts
+warning: Maxwell/Treatise/NewtonianPotentialKernel.lean: imports `Mathlib.Analysis.Calculus.ContDiff.Convolution` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Maxwell/Treatise/NewtonianPotentialKernel.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Integral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Maxwell/Treatise/NewtonianPotentialKernel.lean: imports `Mathlib.MeasureTheory.Measure.Haar.Unique` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18266/18288] Replayed Maxwell.Treatise.Release
+warning: Maxwell/Treatise/Release.lean: imports `Mathlib.Analysis.SpecificLimits.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18267/18288] Ran Maxwell.Treatise.Release:irArts
+warning: Maxwell/Treatise/Release.lean: imports `Mathlib.Analysis.SpecificLimits.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18268/18288] Replayed Maxwell.Treatise.CurrentSheet
+warning: Maxwell/Treatise/CurrentSheet.lean: imports `Mathlib.Analysis.Calculus.MeanValue` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Maxwell/Treatise/CurrentSheet.lean: imports `Mathlib.Analysis.SpecialFunctions.ExpDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18269/18288] Ran Maxwell.Treatise.CurrentSheet:irArts
+warning: Maxwell/Treatise/CurrentSheet.lean: imports `Mathlib.Analysis.Calculus.MeanValue` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Maxwell/Treatise/CurrentSheet.lean: imports `Mathlib.Analysis.SpecialFunctions.ExpDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18272/18288] Replayed Maxwell.Cavendish
+warning: Maxwell/Cavendish.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18273/18288] Ran Maxwell.Cavendish:irArts
+warning: Maxwell/Cavendish.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18276/18288] Replayed Maxwell.Treatise.RecoveryArea
+warning: Maxwell/Treatise/RecoveryArea.lean: imports `Mathlib.Analysis.SpecialFunctions.ImproperIntegrals` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18277/18288] Ran Maxwell.Treatise.RecoveryArea:irArts
+warning: Maxwell/Treatise/RecoveryArea.lean: imports `Mathlib.Analysis.SpecialFunctions.ImproperIntegrals` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18280/18288] Replayed Maxwell.Statements
+warning: Maxwell/Statements.lean: imports `Mathlib.MeasureTheory.Integral.Bochner.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Maxwell/Statements.lean: imports `Mathlib.MeasureTheory.Constructions.Pi` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18281/18288] Ran Maxwell.Statements:irArts
+warning: Maxwell/Statements.lean: imports `Mathlib.MeasureTheory.Integral.Bochner.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Maxwell/Statements.lean: imports `Mathlib.MeasureTheory.Constructions.Pi` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18284/18288] Replayed Maxwell.Treatise.ExponentialRecovery
+warning: Maxwell/Treatise/ExponentialRecovery.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Maxwell/Treatise/ExponentialRecovery.lean:66:20: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Maxwell/Treatise/ExponentialRecovery.lean:66:20: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Maxwell/Treatise/ExponentialRecovery.lean:511:20: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Maxwell/Treatise/ExponentialRecovery.lean:511:20: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Maxwell/Treatise/ExponentialRecovery.lean:591:13: This simp argument is unused:
+  Pi.neg_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18285/18288] Ran Maxwell.Treatise.ExponentialRecovery:irArts
+warning: Maxwell/Treatise/ExponentialRecovery.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [18286/18288] Built Maxwell (3.2s)
+Build completed successfully (18288 jobs).
+BUILD_EXIT=0

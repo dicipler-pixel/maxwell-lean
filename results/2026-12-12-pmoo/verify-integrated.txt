@@ -1,0 +1,4 @@
+HEAD b2c95854c48150ab993c1739886475ce7bb12ab8
+toolchain: Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Wed Dec 16 00:54:10 UTC 2026
+### bash scripts/check_axioms.sh

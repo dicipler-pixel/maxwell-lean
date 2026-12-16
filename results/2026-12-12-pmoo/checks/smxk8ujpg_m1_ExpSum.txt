@@ -1,0 +1,10 @@
+'Maxwell.ExponentialSums.zeros_subsingleton_of_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maxwell.ExponentialSums.fin_zeros_subsingleton_of_one_sign_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Maxwell.ExponentialSums.fin_card_zeros_le_one_of_one_sign_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Maxwell.ExponentialSums.art329_critical_points_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maxwell.ExponentialSums.art329_strict_max_of_critical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maxwell.ExponentialSums.art329_unique_maximum_of_exists' depends on axioms: [propext, Classical.choice, Quot.sound]

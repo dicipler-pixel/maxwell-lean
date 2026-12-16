@@ -1,0 +1,8 @@
+'Maxwell.truncatedKernelIntegrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maxwell.newtonianPotentialIsSolenoidal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maxwell.contDiff_two_newtonPotential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maxwell.newtonianPotentialSolver_of_solvesPoisson' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maxwell.art617Uniqueness_of_newtonianPotentialSolvesPoisson' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maxwell.art616GaugeChoiceAvailable_of_newtonianPotentialSolvesPoisson' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

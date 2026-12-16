@@ -1,0 +1,13 @@
+.ultramath/smxk8ujpg/m6/UniqueCriticalPoint.lean:158:30: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+.ultramath/smxk8ujpg/m6/UniqueCriticalPoint.lean:158:30: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Maxwell.exists_unique_zero_with_signs_of_continuousOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maxwell.exists_unique_hasDerivAt_zero_with_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maxwell.existsUnique_hasDerivAt_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maxwell.zero_unique_of_strictMonoOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maxwell.hasDerivAt_sum_mul_exp_neg_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maxwell.continuous_sum_mul_exp_neg_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maxwell.art329_unique_recovery_maximum_of_derivative_data' depends on axioms: [propext, Classical.choice, Quot.sound]

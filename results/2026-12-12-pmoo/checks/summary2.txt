@@ -1,0 +1,7 @@
+.ultramath/smxk8rbg0/m3/TruncatedKernel.lean EXIT=0
+.ultramath/smxk8rbg0/m6/Target1.lean EXIT=0
+.ultramath/smxk8ujpg/m1/ExpSum.lean EXIT=0
+.ultramath/smxk8ujpg/m2/T1.lean EXIT=0
+.ultramath/smxk8ujpg/m4/ExpCrossing.lean EXIT=0
+.ultramath/smxk8ujpg/m5/Art329Direct.lean EXIT=0
+.ultramath/smxk8ujpg/m6/UniqueCriticalPoint.lean EXIT=0

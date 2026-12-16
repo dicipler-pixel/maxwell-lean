@@ -1,0 +1,74 @@
+.ultramath/smxk8ujpg/m5/Art329Direct.lean:40:33: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+.ultramath/smxk8ujpg/m5/Art329Direct.lean:40:33: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+.ultramath/smxk8ujpg/m5/Art329Direct.lean:79:2: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+.ultramath/smxk8ujpg/m5/Art329Direct.lean:79:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+.ultramath/smxk8ujpg/m5/Art329Direct.lean:97:2: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+.ultramath/smxk8ujpg/m5/Art329Direct.lean:97:6: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+.ultramath/smxk8ujpg/m5/Art329Direct.lean:97:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+.ultramath/smxk8ujpg/m5/Art329Direct.lean:108:2: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+.ultramath/smxk8ujpg/m5/Art329Direct.lean:108:6: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+.ultramath/smxk8ujpg/m5/Art329Direct.lean:108:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+.ultramath/smxk8ujpg/m5/Art329Direct.lean:118:58: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+.ultramath/smxk8ujpg/m5/Art329Direct.lean:118:58: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+.ultramath/smxk8ujpg/m5/Art329Direct.lean:152:10: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+.ultramath/smxk8ujpg/m5/Art329Direct.lean:152:10: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+.ultramath/smxk8ujpg/m5/Art329Direct.lean:170:4: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+.ultramath/smxk8ujpg/m5/Art329Direct.lean:170:8: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+.ultramath/smxk8ujpg/m5/Art329Direct.lean:177:4: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+.ultramath/smxk8ujpg/m5/Art329Direct.lean:177:8: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+.ultramath/smxk8ujpg/m5/Art329Direct.lean:170:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+.ultramath/smxk8ujpg/m5/Art329Direct.lean:177:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+.ultramath/smxk8ujpg/m5/Art329Direct.lean:284:2: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+.ultramath/smxk8ujpg/m5/Art329Direct.lean:284:6: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+.ultramath/smxk8ujpg/m5/Art329Direct.lean:284:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'Maxwell.art329_unique_recovery_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maxwell.art329_criticalPoint_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maxwell.weighted_variance_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maxwell.weighted_variance_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maxwell.recovery_variance_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
