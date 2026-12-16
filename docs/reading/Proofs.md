@@ -346,6 +346,20 @@ Source links for the named declarations in the axiom audit. A declaration can be
 - [`Maxwell.newtonPotential_eq_integral_add`](../../Maxwell/Treatise/NewtonianPotentialC1.lean#L55)
 - [`Maxwell.maxwellNabla2_newtonPotential_of_shellLimit`](../../Maxwell/Treatise/NewtonianPotentialC1.lean#L97)
 
+## Maxwell/Treatise/NewtonianPotentialKernel.lean
+
+- [`Maxwell.truncatedKernelIntegrable`](../../Maxwell/Treatise/NewtonianPotentialKernel.lean#L43)
+- [`Maxwell.locallyIntegrable_inv_eNorm`](../../Maxwell/Treatise/NewtonianPotentialKernel.lean#L84)
+- [`Maxwell.contDiff_two_newtonPotential`](../../Maxwell/Treatise/NewtonianPotentialKernel.lean#L103)
+- [`Maxwell.integrable_source_mul_inv_eNorm`](../../Maxwell/Treatise/NewtonianPotentialKernel.lean#L122)
+- [`Maxwell.newtonPotential_eq_convolution`](../../Maxwell/Treatise/NewtonianPotentialKernel.lean#L132)
+- [`Maxwell.pd_newtonPotential_of_locallyIntegrable`](../../Maxwell/Treatise/NewtonianPotentialKernel.lean#L146)
+- [`Maxwell.newtonianPotentialIsSolenoidal_of_locallyIntegrable`](../../Maxwell/Treatise/NewtonianPotentialKernel.lean#L184)
+- [`Maxwell.newtonianPotentialIsSolenoidal_of_truncatedKernelIntegrable`](../../Maxwell/Treatise/NewtonianPotentialKernel.lean#L209)
+- [`Maxwell.newtonianPotentialIsSolenoidal`](../../Maxwell/Treatise/NewtonianPotentialKernel.lean#L215)
+- [`Maxwell.newtonianPotentialSolvesPoisson_of_poisson_identity`](../../Maxwell/Treatise/NewtonianPotentialKernel.lean#L220)
+- [`Maxwell.art617_existence_of_poisson_identity`](../../Maxwell/Treatise/NewtonianPotentialKernel.lean#L229)
+
 ## Maxwell/Treatise/RadiationPressure.lean
 
 - [`Maxwell.normalStress_tensionWithLateralPressure`](../../Maxwell/Treatise/RadiationPressure.lean#L44)

@@ -13,6 +13,7 @@ import Maxwell.Treatise.BoxComplex
 import Maxwell.Treatise.GaugeLinearFunctional
 import Maxwell.Treatise.NewtonianPotential
 import Maxwell.Treatise.NewtonianPotentialC1
+import Maxwell.Treatise.NewtonianPotentialKernel
 import Maxwell.Treatise.Absorption
 import Maxwell.Treatise.ExponentialRecovery
 import Maxwell.Treatise.Release

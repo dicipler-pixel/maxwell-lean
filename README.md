@@ -28,11 +28,12 @@ words, including steps he later dropped and limits he stated on his own theory.
 
 [Maxwell in print and in Lean](docs/reading/README.md) covers the 101 numbered papers, both
 Treatise editions and the companion books. The [proof index](docs/reading/Proofs.md) links
-to all 339 audited declarations. [Verification](results/2026-12-12/README.md) includes the local
+to all 350 audited declarations. [Verification](results/2026-12-12/README.md) includes the local
 build, full module replay, scope and outstanding source work.
 
 The added modules cover cooling, coupled circuits, dielectric recovery, successive releases,
-current sheets, turning points and the Cavendish notes. Modern consequences are labelled separately.
+current sheets, turning points, the Cavendish notes, the Newtonian-potential kernel and the unique
+recovery maximum of Art. 329. Modern consequences are labelled separately.
 
 ## Fidelity rules
 
@@ -54,7 +55,7 @@ current sheets, turning points and the Cavendish notes. Modern consequences are 
 
 ## What is proved
 
-All with no `sorry`; `scripts/Axioms.lean` audits 339 theorems (`propext`, `Classical.choice`,
+All with no `sorry`; `scripts/Axioms.lean` audits 350 theorems (`propext`, `Classical.choice`,
 `Quot.sound` only).
 
 | Maxwell | Lean name | File |
@@ -95,6 +96,8 @@ All with no `sorry`; `scripts/Axioms.lean` audits 339 theorems (`propext`, `Clas
 | Art. 616: `∇²χ = g(x·w)` solved in closed form, `χ = −G(x·w)/(w·w)` with `G'' = g`, hence `div (𝔄 + ∇χ) = 0` on that family of sources | `maxwellNabla2_gaugeChi`, `exists_gauge_of_dotProduct` | `Treatise/GaugeLinearFunctional.lean` |
 | Art. 616/617, the kernel: `1/|x−y|` is Maxwell-harmonic off the source, in the **Euclidean** `r` (Lean's `‖·‖` on `Vec3` is the sup norm, so `1/‖x‖` is not this kernel); the potential of a compactly supported source decays at infinity; existence follows from one named Poisson lemma | `maxwellNabla2_newtonKernel`, `newtonPotential_tendsto_zero`, `art617_existence_of_poisson` | `Treatise/NewtonianPotential.lean` |
 
+| Art. 616–617, Newtonian kernel: every Euclidean truncation of `1/eNorm` is integrable (the statement keeps `eNorm`; only the integrand is dominated by `1/‖·‖`), the potential of a smooth compactly supported source is `C²`, and `div C = 0` makes it solenoidal | `truncatedKernelIntegrable`, `contDiff_two_newtonPotential`, `newtonianPotentialIsSolenoidal` | `Treatise/NewtonianPotentialKernel.lean` |
+| Art. 617: the regularity conjunct of `NewtonianPotentialSolvesPoisson` is discharged, so the single identity `maxwellNabla2 (newtonPotential C i) x = 4π C x i` implies `NewtonianPotentialSolvesPoisson` and `art617_existence_of_poisson_identity` (the diagonal identity itself remains open) | `newtonianPotentialSolvesPoisson_of_poisson_identity`, `art617_existence_of_poisson_identity` | same |
 | Exponential sums: a sum of `n+1` distinct real exponentials with nonzero coefficients has at most `n` real zeros; with one coefficient sign change, at most one | `card_zeros_expSum_succ`, `expSum_zero_subsingleton`, `expSum_fin_zero_subsingleton` | `Treatise/ExponentialRecovery.lean` |
 | Art. 329: the release voltage `∑ wᵢ(τᵢ − m)e^{−t/τᵢ}` of a finite positive heterogeneous stack has exactly one positive stationary point, `V′ > 0` before and `V′ < 0` after it, and that point is the strict global maximum on `(0, ∞)` | `art329_unique_recovery_maximum` | same |
 
@@ -119,10 +122,13 @@ proved theorem *about* the statement:
   one, 𝔄 that is finite and continuous, satisfies `∇²𝔄 = 4πμC` and `div 𝔄 = 0`, and vanishes at
   infinity, with `C` the total current whose components are `u, v, w` (Art. 607 (E), Art. 618), `μ`
   uniform (Art. 615) and `div C = 0`. **Uniqueness is proved** (`art617_solution_subsingleton`) and
-  `art617Uniqueness_of_exists` reduces the target to existence alone. Existence is open: the
-  Newtonian potential is not in Mathlib, and what is left of it here is `TruncatedKernelIntegrable`,
-  one differentiation under the integral, and the `ε`-shell limit (`NewtonianPotentialShellLimit`,
-  whose only hard ingredient is the cube-face integral `6∫∫_{[-1,1]²}(1+u²+v²)^{-3/2} = 4π`).
+  `art617Uniqueness_of_exists` reduces the target to existence alone. Existence is now reduced to
+  **one** identity: `TruncatedKernelIntegrable` and `NewtonianPotentialIsSolenoidal` are proved
+  (`Treatise/NewtonianPotentialKernel.lean`), as is the `C²` regularity of the potential, so
+  `newtonianPotentialSolvesPoisson_of_poisson_identity` and `art617_existence_of_poisson_identity`
+  need only the diagonal identity `maxwellNabla2 (newtonPotential C i) x = 4π C x i` (equivalently
+  the `ε`-shell limit `NewtonianPotentialShellLimit`, whose hard ingredient is the cube-face or
+  sphere-surface normalization `4π`). That identity is not proved here.
 * `TotalMagnetismZero377` — his empirical position (totals), distinct from Art. 644's `m = 0`.
 * `GravityMediumEnergyNonneg1865` — what the gravity analogy would require (1865 § 82), recorded
   as the dead end he called it.

@@ -25,7 +25,7 @@ These notes cover the structure of 14 downloaded volumes, with selected continuo
 
 ## What survived a proof check
 
-The new modules add 27 named results (12 December 2026); the 16 December additions in `ExponentialRecovery.lean` add 28 more, for 339 audited declarations. Read the hypotheses of each declaration before using its conclusion. Maxwell’s models and experiments provide the inputs. The proofs check consequences and, in two cases, identify incompatible intermediate formulas.
+The new modules add 27 named results (12 December 2026); the 16 December additions in `NewtonianPotentialKernel.lean` and `ExponentialRecovery.lean` add 39 more, for 350 audited declarations. Read the hypotheses of each declaration before using its conclusion. Maxwell’s models and experiments provide the inputs. The proofs check consequences and, in two cases, identify incompatible intermediate formulas.
 
 | Source and file | Count | Scope of the result |
 |---|---:|---|
@@ -37,6 +37,7 @@ The new modules add 27 named results (12 December 2026); the 16 December additio
 | [Art. 659](../../Maxwell/Treatise/CurrentSheet.lean) | 3 | Boundary derivative, time dependence and receding image for a single separated mode |
 | [Art. 735](../../Maxwell/Treatise/TurningPoints.lean) | 2 | Three alternating readings determine a fixed centre under a common attenuation ratio |
 | [Cavendish edition, Note 16](../../Maxwell/Cavendish.lean) | 3 | A distant grounded condenser increases the model capacity when the coupling is nonzero and the stated inequalities hold |
+| [Arts. 616–617, Newtonian kernel](../../Maxwell/Treatise/NewtonianPotentialKernel.lean) | 11 | Euclidean truncation integrability, `C²` potential, solenoidality from `div C = 0`, and the reduction of Art. 617 to the one diagonal Poisson identity |
 | [Arts. 329–330, exponential sums](../../Maxwell/Treatise/ExponentialRecovery.lean) | 28 | At most `n` zeros for `n+1` distinct decaying exponentials, one-sign-change uniqueness, and the unique positive-time recovery maximum |
 
 ## One measurement predicts another

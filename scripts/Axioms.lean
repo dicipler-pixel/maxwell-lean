@@ -320,6 +320,17 @@ diff this list against the sources, so a new theorem cannot be forgotten. -/
 #print axioms Maxwell.art330_two_runs
 #print axioms Maxwell.art735_turning_identity
 #print axioms Maxwell.art735_equilibrium
+#print axioms Maxwell.truncatedKernelIntegrable
+#print axioms Maxwell.locallyIntegrable_inv_eNorm
+#print axioms Maxwell.contDiff_two_newtonPotential
+#print axioms Maxwell.integrable_source_mul_inv_eNorm
+#print axioms Maxwell.newtonPotential_eq_convolution
+#print axioms Maxwell.pd_newtonPotential_of_locallyIntegrable
+#print axioms Maxwell.newtonianPotentialIsSolenoidal_of_locallyIntegrable
+#print axioms Maxwell.newtonianPotentialIsSolenoidal_of_truncatedKernelIntegrable
+#print axioms Maxwell.newtonianPotentialIsSolenoidal
+#print axioms Maxwell.newtonianPotentialSolvesPoisson_of_poisson_identity
+#print axioms Maxwell.art617_existence_of_poisson_identity
 #print axioms ExponentialSums.exists_deriv_zero_finset
 #print axioms ExponentialSums.hasDerivAt_expSum
 #print axioms ExponentialSums.card_zeros_expSum_succ
