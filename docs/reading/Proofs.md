@@ -209,6 +209,37 @@ Source links for the named declarations in the axiom audit. A declaration can be
 - [`Maxwell.art635_electrokineticInFieldDecay`](../../Maxwell/Treatise/Energy.lean#L320)
 - [`Maxwell.art635_electrokineticInField`](../../Maxwell/Treatise/Energy.lean#L371)
 
+## Maxwell/Treatise/ExponentialRecovery.lean
+
+- [`ExponentialSums.exists_deriv_zero_finset`](../../Maxwell/Treatise/ExponentialRecovery.lean#L24)
+- [`ExponentialSums.hasDerivAt_expSum`](../../Maxwell/Treatise/ExponentialRecovery.lean#L57)
+- [`ExponentialSums.card_zeros_expSum_succ`](../../Maxwell/Treatise/ExponentialRecovery.lean#L70)
+- [`ExponentialSums.card_le_pred_of_expSum_eq_zero`](../../Maxwell/Treatise/ExponentialRecovery.lean#L134)
+- [`Maxwell.expSum_eq_pos_sub_neg`](../../Maxwell/Treatise/ExponentialRecovery.lean#L176)
+- [`Maxwell.expPos_pos`](../../Maxwell/Treatise/ExponentialRecovery.lean#L187)
+- [`Maxwell.expNeg_pos`](../../Maxwell/Treatise/ExponentialRecovery.lean#L195)
+- [`Maxwell.weighted_exp_cross_lt`](../../Maxwell/Treatise/ExponentialRecovery.lean#L205)
+- [`Maxwell.expSum_pos_of_lt_of_eq_zero`](../../Maxwell/Treatise/ExponentialRecovery.lean#L237)
+- [`Maxwell.expSum_neg_of_eq_zero_of_lt`](../../Maxwell/Treatise/ExponentialRecovery.lean#L268)
+- [`Maxwell.expSum_zero_subsingleton`](../../Maxwell/Treatise/ExponentialRecovery.lean#L299)
+- [`Maxwell.expSum_zero_subsingleton_of_pos_slow`](../../Maxwell/Treatise/ExponentialRecovery.lean#L312)
+- [`Maxwell.expSum_fin_zero_subsingleton`](../../Maxwell/Treatise/ExponentialRecovery.lean#L332)
+- [`Maxwell.exists_unique_zero_with_signs_of_continuousOn`](../../Maxwell/Treatise/ExponentialRecovery.lean#L368)
+- [`Maxwell.exists_unique_hasDerivAt_zero_with_signs`](../../Maxwell/Treatise/ExponentialRecovery.lean#L441)
+- [`Maxwell.zero_unique_of_strictMonoOn`](../../Maxwell/Treatise/ExponentialRecovery.lean#L478)
+- [`Maxwell.hasDerivAt_art329V`](../../Maxwell/Treatise/ExponentialRecovery.lean#L501)
+- [`Maxwell.continuous_art329V`](../../Maxwell/Treatise/ExponentialRecovery.lean#L513)
+- [`Maxwell.art329V_zero`](../../Maxwell/Treatise/ExponentialRecovery.lean#L519)
+- [`Maxwell.art329V_pos`](../../Maxwell/Treatise/ExponentialRecovery.lean#L524)
+- [`Maxwell.tendsto_art329V`](../../Maxwell/Treatise/ExponentialRecovery.lean#L532)
+- [`Maxwell.exists_lt_and_gt_of_weighted_mean`](../../Maxwell/Treatise/ExponentialRecovery.lean#L552)
+- [`Maxwell.art329D_eq_expSum`](../../Maxwell/Treatise/ExponentialRecovery.lean#L585)
+- [`Maxwell.continuous_art329D`](../../Maxwell/Treatise/ExponentialRecovery.lean#L596)
+- [`Maxwell.art329D_zero_unique`](../../Maxwell/Treatise/ExponentialRecovery.lean#L601)
+- [`Maxwell.art329_exists_slope_samples`](../../Maxwell/Treatise/ExponentialRecovery.lean#L657)
+- [`Maxwell.art329_unique_recovery_maximum`](../../Maxwell/Treatise/ExponentialRecovery.lean#L705)
+- [`ExponentialSums.card_le_pred_of_expSum_eq_zero_of_ne_zero`](../../Maxwell/Treatise/ExponentialRecovery.lean#L760)
+
 ## Maxwell/Treatise/GaugeLinearFunctional.lean
 
 - [`Maxwell.dotCLM_apply`](../../Maxwell/Treatise/GaugeLinearFunctional.lean#L45)

@@ -28,7 +28,7 @@ words, including steps he later dropped and limits he stated on his own theory.
 
 [Maxwell in print and in Lean](docs/reading/README.md) covers the 101 numbered papers, both
 Treatise editions and the companion books. The [proof index](docs/reading/Proofs.md) links
-to all 311 audited declarations. [Verification](results/2026-12-12/README.md) includes the local
+to all 339 audited declarations. [Verification](results/2026-12-12/README.md) includes the local
 build, full module replay, scope and outstanding source work.
 
 The added modules cover cooling, coupled circuits, dielectric recovery, successive releases,
@@ -54,7 +54,7 @@ current sheets, turning points and the Cavendish notes. Modern consequences are 
 
 ## What is proved
 
-All with no `sorry`; `scripts/Axioms.lean` audits 311 theorems (`propext`, `Classical.choice`,
+All with no `sorry`; `scripts/Axioms.lean` audits 339 theorems (`propext`, `Classical.choice`,
 `Quot.sound` only).
 
 | Maxwell | Lean name | File |
@@ -94,6 +94,9 @@ All with no `sorry`; `scripts/Axioms.lean` audits 311 theorems (`propext`, `Clas
 | Art. 617, uniqueness: two solutions differ by a decaying harmonic field, and a decaying harmonic function on `ℝ³` is zero. Liouville is proved here (second-derivative test at an interior maximum, maximum principle on balls, `+εy₀²` perturbation); Mathlib has no maximum principle for harmonic functions on `ℝⁿ`, and `Fin 3 → ℝ` has no inner-product structure, so `Δ` had to be avoided. The solution is unique with **no** hypothesis on the current | `art617_difference`, `liouville_maxwellNabla2`, `art617_uniqueness`, `art617_solution_subsingleton` | `Treatise/VectorPotential.lean` |
 | Art. 616: `∇²χ = g(x·w)` solved in closed form, `χ = −G(x·w)/(w·w)` with `G'' = g`, hence `div (𝔄 + ∇χ) = 0` on that family of sources | `maxwellNabla2_gaugeChi`, `exists_gauge_of_dotProduct` | `Treatise/GaugeLinearFunctional.lean` |
 | Art. 616/617, the kernel: `1/|x−y|` is Maxwell-harmonic off the source, in the **Euclidean** `r` (Lean's `‖·‖` on `Vec3` is the sup norm, so `1/‖x‖` is not this kernel); the potential of a compactly supported source decays at infinity; existence follows from one named Poisson lemma | `maxwellNabla2_newtonKernel`, `newtonPotential_tendsto_zero`, `art617_existence_of_poisson` | `Treatise/NewtonianPotential.lean` |
+
+| Exponential sums: a sum of `n+1` distinct real exponentials with nonzero coefficients has at most `n` real zeros; with one coefficient sign change, at most one | `card_zeros_expSum_succ`, `expSum_zero_subsingleton`, `expSum_fin_zero_subsingleton` | `Treatise/ExponentialRecovery.lean` |
+| Art. 329: the release voltage `∑ wᵢ(τᵢ − m)e^{−t/τᵢ}` of a finite positive heterogeneous stack has exactly one positive stationary point, `V′ > 0` before and `V′ < 0` after it, and that point is the strict global maximum on `(0, ∞)` | `art329_unique_recovery_maximum` | same |
 
 ## What is stated but not proved
 
